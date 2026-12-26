@@ -4,7 +4,6 @@
 
 **Build rules (apply to all code):**
 
-- The person who maintains this app is a final-year student who has never written code. Keep it simple.
 - Python 3.10 or newer. **No classes.** Use plain functions and plain dictionaries and lists.
 - Exactly **4 Python files** (listed in section 5). Keep each function short (about 30 lines at most).
 - Put a short plain-English comment above every function and above every step that is not obvious.
