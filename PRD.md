@@ -1,17 +1,5 @@
 # AI Interviewer: Product Requirements Document (Version 1)
 
-> **Instruction to the coding assistant:** Read this whole document, then build everything in it. Do not add features that are not listed. If a small detail is missing, choose the simplest option and leave a short comment in the code saying what you chose.
-
-**Build rules (apply to all code):**
-
-- Python 3.10 or newer. **No classes.** Use plain functions and plain dictionaries and lists.
-- Exactly **4 Python files** (listed in section 5). Keep each function short (about 30 lines at most).
-- Put a short plain-English comment above every function and above every step that is not obvious.
-- All "friendly" error text comes from section 11 (error IDs E1 to E14). Use the exact wording.
-- The app must never show a Python traceback to the user. Every risky step is wrapped in `try / except Exception as e`, and the screen shows the matching friendly message from section 11.
-- Technical API details (web addresses, field names) are in **Appendix A** at the end, so the main document stays readable aloud.
-
----
 
 ## 1. Overview
 
